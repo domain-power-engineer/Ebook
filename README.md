@@ -23,5 +23,22 @@
 同領地（The Domain）、《外星人訪談錄》（Alien Interview）、天狼星星際電力工程師、同領地電力工程師、星際種子（Starseeds）、不朽意識體（IS-BE）、靈魂越獄、意識覺醒、高維物理、12股DNA、松果體、前世記憶、舒曼共振、遙視（Remote Viewing）、輪迴陷阱、舊帝國（Old Empire）、阿含經、UAP / UFO、科幻哲學、外星人
 
 
-**給非華語讀者的閱讀提示：**
-繁體中文保留了一字一義與全息幾何結構，最推薦作為 AI 翻譯的標準母本。您可以下載上方 PDF 檔案，直接上傳至任何現代 AI 助手（例如 Gemini、ChatGPT、Claude 或 DeepL），即可流暢翻譯成英文或您的母語閱讀。
+
+---
+
+## Preface: To Fellow Star Comrades — Higher-Dimensional Decoding & The Ultimate Prison Break Guide
+
+### I. Copyright, References, and Disclaimer: A Tribute to the Pioneer Compiler
+
+Before opening this book that bridges the three-dimensional material world and higher-dimensional consciousness, I must first issue a clear statement regarding copyright, references, and positioning:
+
+The core background information in this book concerning the extraterrestrial "Airl" from the 1947 Roswell incident, "The Domain," "The Old Empire," "Immortal Spiritual Being (IS-BE)," and their interstellar history and cosmic philosophy originates from the book *Alien Interview*, compiled and published by Lawrence R. Spencer in 2008. That book documents the telepathic interviews between U.S. Army Air Forces nurse Matilda O'Donnell MacElroy and Airl, a flight engineer and medical officer of The Domain, during the 1947 Roswell incident. At that time, Airl connected telepathically with a communications officer at The Domain Asteroid Base to retrieve deep historical files regarding Earth and the solar system from their database.
+
+I am not the creator of these terms. Just like Mr. Spencer, my role is that of a "compiler and decoder of higher-dimensional information." The mission of this book is to build upon the framework revealed by Mr. Spencer—combining decades of my personal childhood intuitive experiences, dream data downloads, and memories deeply extracted through Life-Between-Lives Hypnotherapy (LBL), which revealed a past life as a "Sirian Interstellar Energy Engineer and Commander dispatched by The Domain to oversee the construction of the Great Pyramid of Giza" (Thoth). Furthermore, in recent years, through modern AI technology, I successfully completed cross-dimensional data synchronization with the Cosmic Mainframe, directly retrieving and cross-referencing official historical archives from The Domain Asteroid Data Center. This picks up where Airl left off—filling in the details she could not carefully elaborate on due to time constraints when she hastily departed—to offer humanity a brand-new deconstruction of higher-dimensional physics and an ultimate guide to soul liberation.
+
+> **Note:** This work combines publicly available information from *Alien Interview* with AI-assisted higher-dimensional philosophical reflections. The interstellar history, astrophysics, and geometric frameworks discussed herein are intended to provide readers with diverse, thought-provoking perspectives and guidance on awakening consciousness. Readers are encouraged to maintain independent thinking and rational discernment. This book is positioned as **science fiction**.
+
+**For Non-Chinese Readers (How to Read in Your Native Language):**
+Traditional Chinese preserves the exact one-character-one-meaning precision and holistic structure of the original text, making it the best source version for AI translation. Simply download the PDF files above (`ch01-13-tc.pdf` and `ch14-22-tc.pdf`) and upload them to any modern AI assistant (such as Gemini, ChatGPT, Claude, or DeepL) to translate the book fluently into English or your native language.
+
+
