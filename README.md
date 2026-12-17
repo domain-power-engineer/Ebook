@@ -20,5 +20,9 @@
 
 本書探索意識覺醒、同領地（The Domain）、IS-BE 以及《外星人訪談錄》（Alien Interview）相關的宇宙歷史脈絡，免費公開分享。
 
+本書探討主題 (Topics & Keywords)
+同領地（The Domain）、《外星人訪談錄》（Alien Interview）、天狼星星際電力工程師、同領地電力工程師、星際種子（Starseeds）、不朽意識體（IS-BE）、靈魂越獄、意識覺醒、高維物理、12股DNA、松果體、前世記憶、舒曼共振、遙視（Remote Viewing）、輪迴陷阱、舊帝國（Old Empire）、阿含經、UAP / UFO、科幻哲學、外星人
+
+
 **給非華語讀者的閱讀提示：**
 繁體中文保留了一字一義與全息幾何結構，最推薦作為 AI 翻譯的標準母本。您可以下載上方 PDF 檔案，直接上傳至任何現代 AI 助手（例如 Gemini、ChatGPT、Claude 或 DeepL），即可流暢翻譯成英文或您的母語閱讀。
