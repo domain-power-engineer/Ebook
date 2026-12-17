@@ -1,4 +1,4 @@
-《連繫同領地》來自星際老戰友的呼喚及終極越獄指南｜作者：天狼星星際電力工程師（同領地電力工程師 / The Domain Electrical Engineer）
+
 # 《連繫同領地》來自星際老戰友的呼喚及終極越獄指南
 **Connecting with The Domain: The Call of Old Interstellar Comrades & The Ultimate Prison Break Guide**
 
