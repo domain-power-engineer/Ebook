@@ -15,7 +15,7 @@
 
 ---
 
-直接打開 README.md 檔案的專屬連結： [https://github.com/domain-power-engineer/Ebook/blob/main/README.md](https://github.com/domain-power-engineer/Ebook/blob/main/README.md)
+
 
 ## 關於本書與 AI 翻譯建議 (How to Read in Your Native Language)
 
