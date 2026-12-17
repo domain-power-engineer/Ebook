@@ -1,6 +1,6 @@
 
 # 《連繫同領地》來自星際老戰友的呼喚及終極越獄指南
-**Connecting with The Domain: The Call of Old Interstellar Comrades & The Ultimate Prison Break Guide**
+**Connecting The Domain: The Call of Old Interstellar Comrades & The Ultimate Prison Break Guide**
 
 * **作者（Author）：** 天狼星星際電力工程師（同領地電力工程師 / The Domain Electrical Engineer）
 * **語言版本：** 繁體中文版（Traditional Chinese）— 最適合閱讀與 AI 翻譯成其他母語的標準母本
