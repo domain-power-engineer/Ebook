@@ -15,6 +15,8 @@
 
 ---
 
+直接打開 README.md 檔案的專屬連結： [https://github.com/domain-power-engineer/Ebook/blob/main/README.md](https://github.com/domain-power-engineer/Ebook/blob/main/README.md)
+
 ## 關於本書與 AI 翻譯建議 (How to Read in Your Native Language)
 
 本書探索意識覺醒、同領地（The Domain）、IS-BE 以及《外星人訪談錄》（Alien Interview）相關的宇宙歷史脈絡，免費公開分享。
