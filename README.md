@@ -48,7 +48,7 @@ This e-book is shared **for free** to explore consciousness awakening, *The Doma
 ### 本書探討主題 (Topics & Keywords)
 同領地（The Domain）、《外星人訪談錄》（Alien Interview）、天狼星星際電力工程師、星際種子（Starseeds）、不朽意識體（IS-BE）、靈魂越獄、意識覺醒、高維物理、12股DNA、松果體、前世、 地球監獄、舒曼共振、遙視（Remote Viewing）、輪迴陷阱、舊帝國（Old Empire）、阿含經、UAP / UFO、科幻哲學、外星人
 
-**相關主題與跨語言關鍵字 (Extended Topics & Keywords):** 《一的法則》（The Law of One）、羅斯威爾事件（Roswell）、亞特蘭提斯（Atlantis）、CE-5、Loosh、金字塔（Pyramids）、托特（Thoth）、古火星文明、115號元素、以諾書、都靈裹屍布、多馬福音、香港華富邨UFO、连系同领地、外星人访谈录、同领地、旧帝国、不朽意识体、灵魂越狱、轮回陷阱
+**相關主題與跨語言關鍵字 (Extended Topics & Keywords):** 《一的法則》（The Law of One）、羅斯威爾事件（Roswell）、亞特蘭提斯（Atlantis）、CE-5、Loosh、金字塔（Pyramids）、托特（Thoth）、獅身人面像（Sphinx）、吉薩金字塔（Giza Pyramids）、古火星文明、115號元素、以諾書、都靈裹屍布、多馬福音、香港華富邨UFO、连系同领地、外星人访谈录、同领地、旧帝国、不朽意识体、灵魂越狱、轮回陷阱
 
 ---
 
