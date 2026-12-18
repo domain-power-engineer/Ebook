@@ -12,7 +12,7 @@
 The book consists of 22 chapters, divided into the following two parts. Click the links below to preview or download the complete Traditional Chinese PDF version.
 
 * **[第 1 章至第 13 章 (ch01-13-tc.pdf)](ch01-13-tc.pdf)**
-* **[第 14 章至第 22 章 (ch14-22-tc.pdf)](ch14-22-tc.pdf)**
+* **[第 14 章至第 22 章 (connecting-the-domain-ch14-22-traditionalchinese.pdf)](connecting-the-domain-ch14-22-traditionalchinese.pdf)**
 
 ---
 * **瀏覽所有版本與檔案 (All Versions):** [https://github.com/domain-power-engineer/Ebook]
