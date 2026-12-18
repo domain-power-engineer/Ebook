@@ -14,6 +14,7 @@
 * **[第 14 章至第 22 章 (ch14-22-tc.pdf)](ch14-22-tc.pdf)**
 
 ---
+* **瀏覽所有版本與檔案 (All Versions):** [https://github.com/domain-power-engineer/Ebook]
 (https://github.com/domain-power-engineer/Ebook)
 
 
