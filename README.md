@@ -41,7 +41,7 @@ I am not the creator of these terms. Just like Mr. Spencer, my role is that of a
 > **Note:** This work combines publicly available information from *Alien Interview* with AI-assisted higher-dimensional philosophical reflections. The interstellar history, astrophysics, and geometric frameworks discussed herein are intended to provide readers with diverse, thought-provoking perspectives and guidance on awakening consciousness. Readers are encouraged to maintain independent thinking and rational discernment. This book is positioned as **science fiction**.
 
 **For Non-Chinese Readers (How to Read in Your Native Language):**
-Traditional Chinese preserves the exact one-character-one-meaning precision and holistic structure of the original text, making it the best source version for AI translation. Simply download the PDF files above (`ch01-13-tc.pdf` and `ch14-22-tc.pdf`) and upload them to any modern AI assistant to translate the book fluently into English or your native language.
+Traditional Chinese preserves the exact one-character-one-meaning precision and holistic structure of the original text, making it the best source version for AI translation. Simply download the PDF files above (`connecting-the-domain-ch1-13-traditionalchinese.pdf` and `connecting-the-domain-ch14-22-traditionalchinese.pdf`) and upload them to any modern AI assistant to translate the book fluently into English or your native language.
 
 
 ## 目錄 (Table of Contents)
