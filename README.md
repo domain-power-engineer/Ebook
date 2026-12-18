@@ -23,7 +23,7 @@ The book consists of 22 chapters, divided into the following two parts. Click th
 本書探索意識覺醒、同領地（The Domain）、IS-BE 以及《外星人訪談錄》（Alien Interview）相關的宇宙歷史脈絡，免費公開分享。
 
 本書探討主題 (Topics & Keywords)
-同領地（The Domain）、《外星人訪談錄》（Alien Interview）、天狼星星際電力工程師、同領地電力工程師、星際種子（Starseeds）、不朽意識體（IS-BE）、靈魂越獄、意識覺醒、高維物理、12股DNA、松果體、前世、 地球監獄、舒曼共振、遙視（Remote Viewing）、輪迴陷阱、舊帝國（Old Empire）、阿含經、UAP / UFO、科幻哲學、外星人
+同領地（The Domain）、《外星人訪談錄》（Alien Interview）、天狼星星際電力工程師、星際種子（Starseeds）、不朽意識體（IS-BE）、靈魂越獄、意識覺醒、高維物理、12股DNA、松果體、前世、 地球監獄、舒曼共振、遙視（Remote Viewing）、輪迴陷阱、舊帝國（Old Empire）、阿含經、UAP / UFO、科幻哲學、外星人
 
 
 ---
