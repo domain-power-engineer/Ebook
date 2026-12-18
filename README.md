@@ -25,7 +25,7 @@ The book consists of 22 chapters, divided into the following two parts. Click th
 繁體中文完整保留了「一字一義」的精準結構與全息幾何語義，是交給 AI 轉譯為英文或其他母語時，**語義還原度最高**的標準母本。
 
 **3 步驟以你的母語閱讀（僅供個人閱讀，請勿作商業用途）：**
-1. 點擊上方連結，下載繁體中文版 PDF 檔案（`connecting-the-domain-ch1-13-traditionalchinese.pdf` 及 `connecting-the-domain-ch14-22-traditionalchinese.pdf`）。
+1. 點擊上方連結，下載繁體中文版 PDF 檔案（`connecting-the-domain-ch1-13-traditional-chinese.pdf` 及 `connecting-the-domain-ch14-22-traditional-chinese.pdf`）。
 2. 將檔案（或欲閱讀的章節）上傳至任何現代 AI 助手（如 ChatGPT、Claude、Gemini 等）。
 3. 輸入翻譯指令，例如：*「請將這份 PDF 的內容翻譯成自然流暢的［你的語言］，並保留專有名詞對照。」*
 
