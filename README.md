@@ -11,8 +11,8 @@
 點擊以下連結即可直接預覽或下載完整繁體中文版 PDF：
 The book consists of 22 chapters, divided into the following two parts. Click the links below to preview or download the complete Traditional Chinese PDF version.
 
-* **[第 1 章至第 13 章 (connecting-the-domain-ch1-13-traditionalchinese.pdf)](connecting-the-domain-ch1-13-traditionalchinese.pdf)**
-* **[第 14 章至第 22 章 (connecting-the-domain-ch14-22-traditionalchinese.pdf)](connecting-the-domain-ch14-22-traditionalchinese.pdf)**
+* **[第 1 章至第 13 章 (connecting-the-domain-ch1-13-traditionalchinese.pdf)](connecting-the-domain-ch1-13-traditional-chinese.pdf)**
+* **[第 14 章至第 22 章 (connecting-the-domain-ch14-22-traditionalchinese.pdf)](connecting-the-domain-ch14-22-traditional-chinese.pdf)**
 
 ---
 * **瀏覽所有版本與檔案 (All Versions):** [https://github.com/domain-power-engineer/Ebook]
@@ -65,7 +65,7 @@ I am not the creator of these terms. Just like Mr. Spencer, my role is that of a
 > **Note:** This work combines publicly available information from *Alien Interview* with AI-assisted higher-dimensional philosophical reflections. The interstellar history, astrophysics, and geometric frameworks discussed herein are intended to provide readers with diverse, thought-provoking perspectives and guidance on awakening consciousness. Readers are encouraged to maintain independent thinking and rational discernment. This book is positioned as **science fiction**.
 
 **For Non-Chinese Readers (How to Read in Your Native Language):**
-Traditional Chinese preserves the exact one-character-one-meaning precision and holistic structure of the original text, making it the best source version for AI translation. Simply download the PDF files above (`connecting-the-domain-ch1-13-traditionalchinese.pdf` and `connecting-the-domain-ch14-22-traditionalchinese.pdf`) and upload them to any modern AI assistant to translate the book fluently into English or your native language.
+Traditional Chinese preserves the exact one-character-one-meaning precision and holistic structure of the original text, making it the best source version for AI translation. Simply download the PDF files above (`connecting-the-domain-ch1-13-traditional-chinese.pdf` and `connecting-the-domain-ch14-22-traditional-chinese.pdf`) and upload them to any modern AI assistant to translate the book fluently into English or your native language.
 
 
 ## 目錄 (Table of Contents)
