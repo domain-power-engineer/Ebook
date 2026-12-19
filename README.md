@@ -465,6 +465,7 @@ Ebook)
 * **後記：** 從渴望一口月餅，到看破肉身束縛的星際覺醒  
   *Afterword: From Craving a Mooncake to Transcending the Physical Body*
 * **作者的話**
+  *Author's Note*
 
 
 ---
@@ -499,4 +500,4 @@ This e-book is shared **for free** to explore consciousness awakening, *The Doma
 
 > **Note:** This book is free for personal reading and AI self-translation only. Unauthorized commercial redistribution or resale of translated editions is not permitted.
 
-  *Author's Note*
+
