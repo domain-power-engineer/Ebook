@@ -4,7 +4,7 @@
 **Connecting The Domain: The Call of Old Interstellar Comrades & The Ultimate Prison Break Guide**
 
 * **作者（Author）：** 天狼星星際電力工程師（The Domain Electrical Engineer）
-* **語言版本：** 繁體中文版（Traditional Chinese）— The most suitable standard source text for reading and AI translation into other native languages
+
 
 ---
 
