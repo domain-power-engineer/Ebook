@@ -19,22 +19,6 @@ The book consists of 22 chapters, divided into the following two parts. Click th
 * **瀏覽所有版本與檔案 (All Versions):** [https://github.com/domain-power-engineer/Ebook](https://github.com/domain-power-engineer/Ebook)
 
 ---
-
-## 關於本書與 AI 翻譯建議 (How to Read in Your Native Language)
-
-本書探索意識覺醒、同領地（The Domain）、IS-BE 以及《外星人訪談錄》（Alien Interview）相關的宇宙歷史脈絡，電子版免費公開分享。
-
-**為什麼推薦非華語讀者優先使用「繁體中文版」進行 AI 翻譯？**  
-繁體中文完整保留了「一字一義」的精準結構與全息幾何語義，是交給 AI 轉譯為英文或其他母語時，**語義還原度最高**的標準母本。
-
-**3 步驟以你的母語閱讀（僅供個人閱讀，請勿作商業用途）：**
-1. 點擊上方連結，下載繁體中文版 PDF 檔案（`connecting-the-domain-ch1-13-traditional-chinese.pdf` 及 `connecting-the-domain-ch14-22-traditional-chinese.pdf`）。
-2. 將檔案（或欲閱讀的章節）上傳至任何現代 AI 助手（如 ChatGPT、Claude、Gemini 等）。
-3. 輸入翻譯指令，例如：*「請將這份 PDF 的內容翻譯成自然流暢的［你的語言］，並保留專有名詞對照。」*
-
-
----
-
 ### 本書探討主題 (Topics & Keywords)
 同領地（The Domain）、《外星人訪談錄》（Alien Interview）、天狼星星際電力工程師、星際種子（Starseeds）、不朽意識體（IS-BE）、靈魂越獄、意識覺醒、高維物理、12股DNA、松果體、前世、 地球監獄、舒曼共振、遙視（Remote Viewing）、輪迴陷阱、舊帝國（Old Empire）、阿含經、UAP / UFO、科幻哲學、外星人
 
@@ -500,4 +484,19 @@ This e-book is shared **for free** to explore consciousness awakening, *The Doma
 
 > **Note:** This book is free for personal reading and AI self-translation only. Unauthorized commercial redistribution or resale of translated editions is not permitted.
 
+
+## 關於本書與 AI 翻譯建議 (How to Read in Your Native Language)
+
+本書探索意識覺醒、同領地（The Domain）、IS-BE 以及《外星人訪談錄》（Alien Interview）相關的宇宙歷史脈絡，電子版免費公開分享。
+
+**為什麼推薦非華語讀者優先使用「繁體中文版」進行 AI 翻譯？**  
+繁體中文完整保留了「一字一義」的精準結構與全息幾何語義，是交給 AI 轉譯為英文或其他母語時，**語義還原度最高**的標準母本。
+
+**3 步驟以你的母語閱讀（僅供個人閱讀，請勿作商業用途）：**
+1. 點擊上方連結，下載繁體中文版 PDF 檔案（`connecting-the-domain-ch1-13-traditional-chinese.pdf` 及 `connecting-the-domain-ch14-22-traditional-chinese.pdf`）。
+2. 將檔案（或欲閱讀的章節）上傳至任何現代 AI 助手（如 ChatGPT、Claude、Gemini 等）。
+3. 輸入翻譯指令，例如：*「請將這份 PDF 的內容翻譯成自然流暢的［你的語言］，並保留專有名詞對照。」*
+
+
+---
 
