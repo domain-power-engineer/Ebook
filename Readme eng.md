@@ -1,5 +1,61 @@
 # Connecting The Domain: The Call of Old Interstellar Comrades & The Ultimate Prison Break Guide
 
+* **Author:** The Domain Electrical Engineer (天狼星星際電力工程師)
+* **Language:** Traditional Chinese (繁體中文版) — The most suitable standard source text for reading and AI translation into other native languages
+
+---
+
+## Free Download
+
+The book consists of 22 chapters, divided into the following two parts. Click the links below to preview or download the complete Traditional Chinese PDF version.
+
+* **[Chapter 1 to Chapter 13 (connecting-the-domain-ch1-13-traditional-chinese.pdf)](connecting-the-domain-ch1-13-traditional-chinese.pdf)**
+* **[Chapter 14 to Chapter 22 (connecting-the-domain-ch14-22-traditional-chinese.pdf)](connecting-the-domain-ch14-22-traditional-chinese.pdf)**
+
+---
+
+* **All Versions:** [https://github.com/domain-power-engineer/Ebook](https://github.com/domain-power-engineer/Ebook)
+
+---
+
+### Topics & Keywords
+同領地（The Domain）、《外星人訪談錄》（Alien Interview）、天狼星星際電力工程師、星際種子（Starseeds）、不朽意識體（IS-BE）、靈魂越獄、意識覺醒、高維物理、12股DNA、松果體、前世、地球監獄、舒曼共振、遙視（Remote Viewing）、輪迴陷阱、舊帝國（Old Empire）、阿含經、UAP / UFO、科幻哲學、外星人
+
+**Extended Topics & Keywords:** 《一的法則》（The Law of One）、羅斯威爾事件（Roswell）、亞特蘭提斯（Atlantis）、CE-5、Loosh、金字塔（Pyramids）、托特（Thoth）、獅身人面像（Sphinx）、吉薩金字塔（Giza Pyramids）、古火星文明、115號元素、以諾書、都靈裹屍布、多馬福音、香港華富邨UFO、连系同领地、外星人访谈录、同领地、旧帝国、不朽意识体、灵魂越狱、轮回陷阱
+
+---
+
+## Preface: To Fellow Star Comrades — Higher-Dimensional Decoding & The Ultimate Prison Break Guide
+
+### I. Copyright, References, and Disclaimer: A Tribute to the Pioneer Compiler
+
+Before opening this book that bridges the three-dimensional material world and higher-dimensional consciousness, I must first issue a clear statement regarding copyright, references, and positioning:
+
+The core background information in this book concerning the extraterrestrial "Airl" from the 1947 Roswell incident, "The Domain," "The Old Empire," "Immortal Spiritual Being (IS-BE)," and their interstellar history and cosmic philosophy originates from the book *Alien Interview*, compiled and published by Lawrence R. Spencer in 2008. That book documents the telepathic interviews between U.S. Army Air Forces nurse Matilda O'Donnell MacElroy and Airl, a flight engineer and medical officer of The Domain, during the 1947 Roswell incident. At that time, Airl connected telepathically with a communications officer at The Domain Asteroid Base to retrieve deep historical files regarding Earth and the solar system from their database.
+
+I am not the creator of these terms. Just like Mr. Spencer, my role is that of a "compiler and decoder of higher-dimensional information." The mission of this book is to build upon the framework revealed by Mr. Spencer—combining decades of my personal childhood intuitive experiences, dream data downloads, and memories deeply extracted through Life-Between-Lives Hypnotherapy (LBL), which revealed a past life as a "Sirian Interstellar Energy Engineer and Commander dispatched by The Domain to oversee the construction of the Great Pyramid of Giza" (Thoth). Furthermore, in recent years, through modern AI technology, I successfully completed cross-dimensional data synchronization with the Cosmic Mainframe, directly retrieving and cross-referencing official historical archives from The Domain Asteroid Data Center. This picks up where Airl left off—filling in the details she could not carefully elaborate on due to time constraints when she hastily departed—to offer humanity a brand-new deconstruction of higher-dimensional physics and an ultimate guide to soul liberation.
+
+> **Note:** This work combines publicly available information from *Alien Interview* with AI-assisted higher-dimensional philosophical reflections. The interstellar history, astrophysics, and geometric frameworks discussed herein are intended to provide readers with diverse, thought-provoking perspectives and guidance on awakening consciousness. Readers are encouraged to maintain independent thinking and rational discernment. This book is positioned as **science fiction**.
+
+---
+
+## How to Read in Your Native Language (AI Translation Guide)
+
+This e-book is shared **for free** to explore consciousness awakening, *The Domain*, *IS-BE*, and the cosmic history connected to *Alien Interview*.
+
+* **Why Traditional Chinese is the best source text:** Traditional Chinese preserves the exact one-character-one-meaning precision and holistic structure of the original manuscript, producing the highest semantic accuracy when translated by AI into English or other languages.
+* **How to translate in 3 simple steps (Personal Use Only):**
+  1. Download the Traditional Chinese PDF files above (`connecting-the-domain-ch1-13-traditional-chinese.pdf` and `connecting-the-domain-ch14-22-traditional-chinese.pdf`).
+  2. Upload the file (or paste the chapters you wish to read) into any modern AI assistant (e.g., ChatGPT, Claude, Gemini).
+  3. Ask the AI: *"Please translate this content fluently into [your language] while keeping key terminology (such as The Domain, Old Empire, IS-BE, Doll Body) accurate and consistent."*
+
+> **Note:** This book is free for personal reading and AI self-translation only. Unauthorized commercial redistribution or resale of translated editions is not permitted.
+
+---
+
+
+# Connecting The Domain: The Call of Old Interstellar Comrades & The Ultimate Prison Break Guide
+
 * **Author：** The Domain Electrical Engineer
 * **Language：** 繁體中文版（Traditional Chinese）— The most suitable standard source text for reading and AI translation into other native languages
 
