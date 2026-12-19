@@ -1,8 +1,8 @@
-# 《连系同领地》来自星际老战友的呼唤及终极越狱指南
-**Connecting The Domain: The Call of Old Interstellar Comrades & The Ultimate Prison Break Guide**
 
-* **作者（Author）：** 天狼星星际电力工程师（The Domain Electrical Engineer）
-* **语言版本：** 繁体中文版（Traditional Chinese）— The most suitable standard source text for reading and AI translation into other native languages
+# 《连系同领地》
+### 《来自星际老战友的呼唤及终极越狱指南》
+**着：天狼星星际电力工程师**
+
 
 —
 
@@ -25,10 +25,6 @@ The book consists of 22 chapters, divided into the following two parts. Click th
 **相关主题与跨语言关键字 (Extended Topics & Keywords):** 《一的法则》（The Law of One）、罗斯威尔事件（Roswell）、亚特兰提斯（Atlantis）、CE-5、Loosh、金字塔（Pyramids）、托特（Thoth）、狮身人面像（Sphinx）、吉萨金字塔（Giza Pyramids）、古火星文明、115号元素、以诺书、都灵裹尸布、多马福音、香港华富邨UFO、连系同领地、外星人访谈录、同领地、旧帝国、不朽意识体、灵魂越狱、轮回陷阱
 
 
-
-# 《连系同领地》
-### 《来自星际老战友的呼唤及终极越狱指南》
-**着：天狼星星际电力工程师**
 
 —
 
