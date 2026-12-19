@@ -46,8 +46,9 @@ This e-book is shared **for free** to explore consciousness awakening, *The Doma
 * **Why Traditional Chinese is the best source text:** Traditional Chinese preserves the exact one-character-one-meaning precision and holistic structure of the original manuscript, producing the highest semantic accuracy when translated by AI into English or other languages.
 * **How to translate in 3 simple steps (Personal Use Only):**
   1. Download the Traditional Chinese PDF files above (`connecting-the-domain-ch1-13-traditional-chinese.pdf` and `connecting-the-domain-ch14-22-traditional-chinese.pdf`).
-  2. Upload the file (or paste the chapters you wish to read) into any modern AI assistant (e.g., ChatGPT, Claude, Gemini).
-  3. Ask the AI: *"Please translate this content fluently into [your language] while keeping key terminology (such as The Domain, Old Empire, IS-BE, Doll Body) accurate and consistent."*
+  2. Upload the file (or paste the section you wish to read) into any modern AI assistant (e.g., ChatGPT, Claude, Gemini).
+  3. **Important Tip (Avoid Truncation):** Because each PDF exceeds 1,000 pages, do **not** ask the AI to translate the entire file at once. Instead, ask it to translate **no more than 5 pages (or one short section) at a time**:  
+     *"Please translate pages [X–Y] (or [Chapter X, Section Y]) fluently into [your language] without summarizing or omitting any details. Keep key terminology (such as The Domain, Old Empire, IS-BE, Doll Body) accurate and consistent."*
 
 > **Note:** This book is free for personal reading and AI self-translation only. Unauthorized commercial redistribution or resale of translated editions is not permitted.
 
