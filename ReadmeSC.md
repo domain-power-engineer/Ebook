@@ -1,3 +1,28 @@
+# 《连系同领地》来自星际老战友的呼唤及终极越狱指南
+**Connecting The Domain: The Call of Old Interstellar Comrades & The Ultimate Prison Break Guide**
+
+* **作者（Author）：** 天狼星星际电力工程师（The Domain Electrical Engineer）
+* **语言版本：** 繁体中文版（Traditional Chinese）— The most suitable standard source text for reading and AI translation into other native languages
+
+—
+
+## 免费电子书下载 (Free Download)
+
+点击以下连结即可直接预览或下载完整繁体中文版 PDF：
+The book consists of 22 chapters, divided into the following two parts. Click the links below to preview or download the complete Traditional Chinese PDF version.
+
+* **[第 1 章至第 13 章 (connecting-the-domain-ch1-13-traditional-chinese.pdf)](connecting-the-domain-ch1-13-traditional-chinese.pdf)**
+* **[第 14 章至第 22 章 (connecting-the-domain-ch14-22-traditional-chinese.pdf)](connecting-the-domain-ch14-22-traditional-chinese.pdf)**
+
+
+—
+* **浏览所有版本与档案 (All Versions):** [https://github.com/domain-power-engineer/Ebook](https://github.com/domain-power-engineer/Ebook)
+
+—
+### 本书探讨主题 (Topics & Keywords)
+同领地（The Domain）、《外星人访谈录》（Alien Interview）、天狼星星际电力工程师、星际种子（Starseeds）、不朽意识体（IS-BE）、灵魂越狱、意识觉醒、高维物理、12股DNA、松果体、前世、 地球监狱、舒曼共振、遥视（Remote Viewing）、轮回陷阱、旧帝国（Old Empire）、阿含经、UAP / UFO、科幻哲学、外星人
+
+**相关主题与跨语言关键字 (Extended Topics & Keywords):** 《一的法则》（The Law of One）、罗斯威尔事件（Roswell）、亚特兰提斯（Atlantis）、CE-5、Loosh、金字塔（Pyramids）、托特（Thoth）、狮身人面像（Sphinx）、吉萨金字塔（Giza Pyramids）、古火星文明、115号元素、以诺书、都灵裹尸布、多马福音、香港华富邨UFO、连系同领地、外星人访谈录、同领地、旧帝国、不朽意识体、灵魂越狱、轮回陷阱
 
 
 
