@@ -37,12 +37,9 @@ The book consists of 22 chapters, divided into the following two parts. Click th
 
 **相關主題與跨語言關鍵字 (Extended Topics & Keywords):** 《一的法則》（The Law of One）、羅斯威爾事件（Roswell）、亞特蘭提斯（Atlantis）、CE-5、Loosh、金字塔（Pyramids）、托特（Thoth）、獅身人面像（Sphinx）、吉薩金字塔（Giza Pyramids）、古火星文明、115號元素、以諾書、都靈裹屍布、多馬福音、香港華富邨UFO、连系同领地、外星人访谈录、同领地、旧帝国、不朽意识体、灵魂越狱、轮回陷阱
 
-# 《連繫同領地》
+## 《連繫同領地》
 ### 《來自星際老戰友的呼喚及終極越獄指南》
 **著：天狼星星際電力工程師**
-
----
-
 ## 【前言】致星際同仁——高維解碼與終極越獄指南
 
 ### 一、版權、參考與立場免責聲明：向先驅整理者致敬
