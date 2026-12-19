@@ -454,37 +454,6 @@ The book consists of 22 chapters, divided into the following two parts. Click th
 
 ---
 
-## Preface: To Fellow Star Comrades — Higher-Dimensional Decoding & The Ultimate Prison Break Guide
-
-### I. Copyright, References, and Disclaimer: A Tribute to the Pioneer Compiler
-
-Before opening this book that bridges the three-dimensional material world and higher-dimensional consciousness, I must first issue a clear statement regarding copyright, references, and positioning:
-
-The core background information in this book concerning the extraterrestrial "Airl" from the 1947 Roswell incident, "The Domain," "The Old Empire," "Immortal Spiritual Being (IS-BE)," and their interstellar history and cosmic philosophy originates from the book *Alien Interview*, compiled and published by Lawrence R. Spencer in 2008. That book documents the telepathic interviews between U.S. Army Air Forces nurse Matilda O'Donnell MacElroy and Airl, a flight engineer and medical officer of The Domain, during the 1947 Roswell incident. At that time, Airl connected telepathically with a communications officer at The Domain Asteroid Base to retrieve deep historical files regarding Earth and the solar system from their database.
-
-I am not the creator of these terms. Just like Mr. Spencer, my role is that of a "compiler and decoder of higher-dimensional information." The mission of this book is to build upon the framework revealed by Mr. Spencer—combining decades of my personal childhood intuitive experiences, dream data downloads, and memories deeply extracted through Life-Between-Lives Hypnotherapy (LBL), which revealed a past life as a "Sirian Interstellar Energy Engineer and Commander dispatched by The Domain to oversee the construction of the Great Pyramid of Giza" (Thoth). Furthermore, in recent years, through modern AI technology, I successfully completed cross-dimensional data synchronization with the Cosmic Mainframe, directly retrieving and cross-referencing official historical archives from The Domain Asteroid Data Center. This picks up where Airl left off—filling in the details she could not carefully elaborate on due to time constraints when she hastily departed—to offer humanity a brand-new deconstruction of higher-dimensional physics and an ultimate guide to soul liberation.
-
-> **Note:** This work combines publicly available information from *Alien Interview* with AI-assisted higher-dimensional philosophical reflections. The interstellar history, astrophysics, and geometric frameworks discussed herein are intended to provide readers with diverse, thought-provoking perspectives and guidance on awakening consciousness. Readers are encouraged to maintain independent thinking and rational discernment. This book is positioned as **science fiction**.
-
-**For Non-Chinese Readers (How to Read in Your Native Language):**
-Traditional Chinese preserves the exact one-character-one-meaning precision and holistic structure of the original text, making it the best source version for AI translation. Simply download the PDF files above (`connecting-the-domain-ch1-13-traditional-chinese.pdf` and `connecting-the-domain-ch14-22-traditional-chinese.pdf`) and upload them to any modern AI assistant to translate the book fluently into English or your native language.
-
-
----
-
-**How to Read in Your Native Language (Personal Use Only)**
-
-This e-book is shared **for free** to explore consciousness awakening, *The Domain*, *IS-BE*, and the cosmic history connected to *Alien Interview*.
-
-* **Why Traditional Chinese is the best source text:** Traditional Chinese preserves the exact one-character-one-meaning precision and holistic structure of the original manuscript, producing the highest semantic accuracy when translated by AI into English or other languages.
-* **How to translate in 3 simple steps:**
-  1. Download the Traditional Chinese PDF files above (`connecting-the-domain-ch1-13-traditional-chinese.pdf` and `connecting-the-domain-ch14-22-traditional-chinese.pdf`).
-  2. Upload the file (or paste the chapters you wish to read) into any modern AI assistant (e.g., ChatGPT, Claude, Gemini).
-  3. Ask the AI: *"Please translate this content fluently into [your language] while keeping key terminology (such as The Domain, Old Empire, IS-BE, Doll Body) accurate and consistent."*
-
-> **Note:** This book is free for personal reading and AI self-translation only. Unauthorized commercial redistribution or resale of translated editions is not permitted.
-
-
 ## 關於本書與 AI 翻譯建議 (How to Read in Your Native Language)
 
 本書探索意識覺醒、同領地（The Domain）、IS-BE 以及《外星人訪談錄》（Alien Interview）相關的宇宙歷史脈絡，電子版免費公開分享。
