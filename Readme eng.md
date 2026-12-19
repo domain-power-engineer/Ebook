@@ -1,12 +1,11 @@
-# 《連繫同領地》來自星際老戰友的呼喚及終極越獄指南
-**Connecting The Domain: The Call of Old Interstellar Comrades & The Ultimate Prison Break Guide**
+# Connecting The Domain: The Call of Old Interstellar Comrades & The Ultimate Prison Break Guide**
 
-* **作者（Author）：** 天狼星星際電力工程師（The Domain Electrical Engineer）
-* **語言版本：** 繁體中文版（Traditional Chinese）— The most suitable standard source text for reading and AI translation into other native languages
+* **Author：** The Domain Electrical Engineer
+* **Language：** 繁體中文版（Traditional Chinese）— The most suitable standard source text for reading and AI translation into other native languages
 
 ---
 
-## 免費電子書下載 (Free Download)
+## Free Download
 
 
 The book consists of 22 chapters, divided into the following two parts. Click the links below to preview or download the complete Traditional Chinese PDF version.
