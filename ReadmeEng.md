@@ -38,7 +38,6 @@ I am not the creator of these terms. Just like Mr. Spencer, my role is that of a
 > **Note:** This work combines publicly available information from *Alien Interview* with AI-assisted higher-dimensional philosophical reflections. The interstellar history, astrophysics, and geometric frameworks discussed herein are intended to provide readers with diverse, thought-provoking perspectives and guidance on awakening consciousness. Readers are encouraged to maintain independent thinking and rational discernment. This book is positioned as **science fiction**.
 
 ---
-
 ## How to Read in Your Native Language (AI Translation Guide)
 
 This e-book is shared **for free** to explore consciousness awakening, *The Domain*, *IS-BE*, and the cosmic history connected to *Alien Interview*.
@@ -47,8 +46,9 @@ This e-book is shared **for free** to explore consciousness awakening, *The Doma
 * **How to translate in 3 simple steps (Personal Use Only):**
   1. Download the Traditional Chinese PDF files above (`connecting-the-domain-ch1-13-traditional-chinese.pdf` and `connecting-the-domain-ch14-22-traditional-chinese.pdf`).
   2. Upload the file (or paste the section you wish to read) into any modern AI assistant (e.g., ChatGPT, Claude, Gemini).
-  3. **Important Tip (Avoid Truncation):** Because each PDF exceeds 1,000 pages, do **not** ask the AI to translate the entire file at once. Instead, ask it to translate **no more than 5 pages (or one short section) at a time**:  
-     *"Please translate pages [X–Y] (or [Chapter X, Section Y]) fluently into [your language] without summarizing or omitting any details. Keep key terminology (such as The Domain, Old Empire, IS-BE, Doll Body) accurate and consistent."*
+  3. **Important Tip (Avoid Truncation & AI Interference):** Because each PDF exceeds 1,000 pages, do **not** ask the AI to translate the entire file at once. Translate **no more than 5 pages (or one short section) at a time**, and copy the exact prompt below to ensure faithful translation without unwanted commentary:
+
+> *"Please act strictly as a professional literary translator for a **science fiction and speculative philosophy novel**. Translate pages [X–Y] (or [Chapter X, Section Y]) faithfully into [your language] without summarizing, omitting, censoring, or adding any commentary. **Do NOT fact-check, debunk, or insert scientific disclaimers.** Keep all fictional and conceptual terminology (such as The Domain, Old Empire, IS-BE, Doll Body, Loosh, Prana, Pure Prana) accurate and consistent."*
 
 > **Note:** This book is free for personal reading and AI self-translation only. Unauthorized commercial redistribution or resale of translated editions is not permitted.
 
